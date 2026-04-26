@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c9e871ee796c1db45a739a6294ba55a4
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - logic: {instanceID: 0}
+  - spawnScript: {instanceID: 0}
+  - Bullet: {fileID: 2681596580699163367, guid: 16602961e6e26e84cba73325b710efb1, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
